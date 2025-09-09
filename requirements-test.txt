@@ -110,7 +110,7 @@ cryptography==44.0.0
     #   pyopenssl
 decorator==5.1.1
     # via jsonpath-rw
-deepdiff==8.1.1
+deepdiff==8.6.1
     # via
     #   localstack-core (pyproject.toml)
     #   localstack-snapshot
