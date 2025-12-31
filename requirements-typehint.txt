@@ -77,7 +77,7 @@ cachetools==5.5.0
     #   localstack-core (pyproject.toml)
 cattrs==24.1.2
     # via jsii
-cbor2==5.6.5
+cbor2==5.8.0
     # via localstack-core
 certifi==2024.12.14
     # via
