@@ -43,7 +43,7 @@ aws-sam-translator==1.94.0
     #   localstack-core
 aws-xray-sdk==2.14.0
     # via moto-ext
-awscli==1.36.38
+awscli==1.44.38
     # via localstack-core
 awscrt==0.23.6
     # via localstack-core
